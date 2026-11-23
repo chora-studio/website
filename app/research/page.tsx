@@ -13,7 +13,7 @@ async function getResearchArtifacts() {
   return [
     { group: 'about', items: getArtifacts('about') },
     { group: 'concepts', items: getArtifacts('concepts') },
-    { group: 'tutorials', items: getArtifacts('tutorials') },
+    { group: 'tutorials', items: getArtifacts('tutorials').sort((a, b) => a.order - b.order) },
   ]
 }
 

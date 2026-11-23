@@ -17,6 +17,12 @@ const PrototypesPage = () => {
       </div>
       <div className={styles.content}>
         <div>
+          <p>
+            {
+              'Chora Studio is developing experimental software with a focus on tools and infrastructure for decentralized protocols and agentic systems.'
+            }
+          </p>
+          <hr />
           <h2>{'chai'}</h2>
           <p>
             <i>{'2026 - present'}</i>

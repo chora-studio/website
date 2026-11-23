@@ -10,10 +10,12 @@
   composes: content-full from '../../../../styles/content.css';
 }
 
+.content h1,
 .content h2,
 .content h3,
 .content h4 {
-    margin: 1em 0;
+    font-weight: 400;
+    margin: 1.5em 0 0.5em 0 !important;
 }
 
 .content h4 {
