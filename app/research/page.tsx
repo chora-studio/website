@@ -33,6 +33,7 @@ const ResearchPage = async () => {
               'Chora Studio is researching decentralized protocols and agentic systems with a special interest in privacy-preserving technologies.'
             }
           </p>
+          <hr />
           {!artifacts.length ? (
             <p>
               <i>{'failed to load artifacts'}</i>

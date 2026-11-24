@@ -73,7 +73,7 @@ const PrototypesPage = () => {
           <p>
             <b>{'tech stack'}</b>
           </p>
-          <i>{'Rust, Typescript, React, Nostr, IPFS'}</i>
+          <i>{'Rust, Nostr, Typescript, React, IPFS'}</i>
           <p>
             <b>{'source code'}</b>
           </p>
@@ -186,7 +186,7 @@ const PrototypesPage = () => {
           <p>
             <b>{'tech stack'}</b>
           </p>
-          <i>{'Solidity, Truffle, Typescript, React, IPFS'}</i>
+          <i>{'Solidity, Truffle, Ethereum, Typescript, React, IPFS'}</i>
         </div>
       </div>
     </div>
