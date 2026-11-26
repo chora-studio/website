@@ -16,7 +16,6 @@
     "build": "next build",
     "lint": "next lint",
     "format": "prettier --write .",
-    "test": "echo 'test not configured'",
     "clean": "rm -rf .next dist node_modules"
   },
   "dependencies": {
