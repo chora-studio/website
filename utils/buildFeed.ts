@@ -8,6 +8,7 @@ function getAllArtifacts() {
   return [
     // ...getArtifacts('about'),
     ...getArtifacts('concepts'),
+    // ...getArtifacts('reports'),
     // ...getArtifacts('tutorials'),
   ]
 }

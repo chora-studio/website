@@ -11,8 +11,9 @@ export const metadata: Metadata = {
 
 async function getResearchArtifacts() {
   return [
-    { group: 'about', items: getArtifacts('about') },
+    // { group: 'about', items: getArtifacts('about') },
     { group: 'concepts', items: getArtifacts('concepts') },
+    // { group: 'reports', items: getArtifacts('reports') },
     { group: 'tutorials', items: getArtifacts('tutorials').sort((a, b) => a.order - b.order) },
   ]
 }

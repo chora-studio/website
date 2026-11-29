@@ -1,0 +1,30 @@
+import { Feed, Publication } from 'opds-ts/v2';
+import { getArtifacts } from "utils";
+
+// const SITE_URL = "http://localhost:3000";
+const SITE_URL = "https://chora.studio";
+
+const OPEN_ACCESS = 'http://opds-spec.org/acquisition/open-access';
+
+function getPublications() {
+  return [
+    ...getArtifacts('reports'),
+  ]
+}
+
+export function buildOpds() {
+  const feed = new Feed('Chora Studio').addSelfLink('/opds')
+
+  for (const p of getPublications()) {
+    feed.addPublication(new Publication(p.id, p.title)
+      .setType('http://schema.org/Book')
+      .addAuthor(p.author)
+      .addSelfLink('/opds/publications/' + p.id)
+      .addAcquisition(p.pdf, 'application/pdf', OPEN_ACCESS as any)
+      .addAcquisition(p.epub, 'application/epub+zip', OPEN_ACCESS as any)
+      .addImage(p.image, 'image/png')
+    )
+  }
+
+  return feed.toJson({ baseUrl: SITE_URL, prettyPrint: true });
+}
