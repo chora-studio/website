@@ -1,14 +1,13 @@
 import { Feed, Publication } from 'opds-ts/v2';
 import { getArtifacts } from "utils";
 
-// const SITE_URL = "http://localhost:3000";
-const SITE_URL = "https://chora.studio";
+const SITE_URL = process.env.NODE_ENV === "production" ? "https://chora.studio" : "http://localhost:3000";
 
 const OPEN_ACCESS = 'http://opds-spec.org/acquisition/open-access';
 
 function getPublications() {
   return [
-    ...getArtifacts('reports'),
+    ...getArtifacts('reports').filter(a => a.status === "active"),
   ]
 }
 

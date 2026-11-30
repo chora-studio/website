@@ -1,3 +1,3 @@
 [submodule "artifacts"]
 	path = artifacts
-	url = https://github.com/chora-studio/artifacts
+	url = https://git.chora.studio/chora-studio/artifacts

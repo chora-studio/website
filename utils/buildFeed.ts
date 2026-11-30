@@ -1,15 +1,11 @@
 import { Feed } from "feed";
 import { getArtifacts } from "utils";
 
-// const SITE_URL = "http://localhost:3000";
-const SITE_URL = "https://chora.studio";
+const SITE_URL = process.env.NODE_ENV === "production" ? "https://chora.studio" : "http://localhost:3000";
 
 function getAllArtifacts() {
   return [
-    // ...getArtifacts('about'),
-    ...getArtifacts('concepts'),
-    // ...getArtifacts('reports'),
-    // ...getArtifacts('tutorials'),
+    ...getArtifacts('reports').filter(a => a.status === "active"),
   ]
 }
 
