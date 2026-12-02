@@ -41,16 +41,16 @@ const PrototypesPage = () => {
           </p>
           <ul>
             <li>
-              <a href="https://github.com/chora-studio/chai" target="_blank">
-                {'https://github.com/chora-studio/chai'}
+              <a href="https://git.chora.studio/chora-studio/chai" target="_blank">
+                {'https://git.chora.studio/chora-studio/chai'}
               </a>
             </li>
             <li>
               <a
-                href="https://github.com/chora-studio/chai-examples"
+                href="https://git.chora.studio/chora-studio/chai-examples"
                 target="_blank"
               >
-                {'https://github.com/chora-studio/chai-examples'}
+                {'https://git.chora.studio/chora-studio/chai-examples'}
               </a>
             </li>
           </ul>
@@ -79,8 +79,8 @@ const PrototypesPage = () => {
           </p>
           <ul>
             <li>
-              <a href="https://github.com/chora-io" target="_blank">
-                {'https://github.com/chora-io'}
+              <a href="https://git.chora.io/chora-io" target="_blank">
+                {'https://git.chora.io/chora-io'}
               </a>
             </li>
           </ul>
@@ -115,38 +115,8 @@ const PrototypesPage = () => {
           </p>
           <ul>
             <li>
-              <a href="https://github.com/chora-studio/web" target="_blank">
-                {'https://github.com/chora-studio/web'}
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/chora-studio/docs" target="_blank">
-                {'https://github.com/chora-studio/docs'}
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/chora-studio/chora" target="_blank">
-                {'https://github.com/chora-studio/chora'}
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/chora-studio/mods" target="_blank">
-                {'https://github.com/chora-studio/mods'}
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/chora-studio/server" target="_blank">
-                {'https://github.com/chora-studio/server'}
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/chora-studio/schema" target="_blank">
-                {'https://github.com/chora-studio/schema'}
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/chora-studio/testing" target="_blank">
-                {'https://github.com/chora-studio/testing'}
+              <a href="https://git.chora.studio/chora-archive" target="_blank">
+                {'https://git.chora.studio/chora-archive'}
               </a>
             </li>
           </ul>
@@ -173,6 +143,12 @@ const PrototypesPage = () => {
             <b>{'tech stack'}</b>
           </p>
           <i>{'Typescript, React, Arduino, RaspberryPi'}</i>
+          <p>
+            <b>{'source code'}</b>
+          </p>
+          <i>
+            {"unavailable"}
+          </i>
           <hr />
           <h2>{'chora (decentralized organizations)'}</h2>
           <p>
@@ -187,6 +163,12 @@ const PrototypesPage = () => {
             <b>{'tech stack'}</b>
           </p>
           <i>{'Solidity, Truffle, Ethereum, Typescript, React, IPFS'}</i>
+          <p>
+            <b>{'source code'}</b>
+          </p>
+          <i>
+            {"unavailable"}
+          </i>
         </div>
       </div>
     </div>
